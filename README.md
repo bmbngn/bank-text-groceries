@@ -1,4 +1,4 @@
-# Filed under groceries for the third time this week, and none of them fed you
+# 2:11 a.m.: $47.99 for the shower-idea domain, dignity declined
 
 [![make.fun · u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98](https://make.fun/badge/u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98.svg)](https://make.fun/bounty/u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98)
 [![rank](https://make.fun/badge/u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98/bmbngn/bank-text-groceries/rank.svg)](https://make.fun/bounty/u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-vinzsenzo-2-a-m-bank-text-one-liner-ce9a2a98)
@@ -6,13 +6,12 @@
 
 A single-file Python program (`main.py`, standard library only) that writes
 one line — the text a bank account sends its owner at 2 a.m. after an
-impulse purchase — to `/output/entry.txt` (an optional first argument
-overrides the output path for local testing). The account is not a scold
-but an accomplice: it has filed an $86.40 "waterproof" karaoke mic under
-groceries for the third time this week, and it is quietly keeping score.
-Candidate lines and the rejected stock angles are judged in the `main.py`
-docstring. The program validates the gate (UTF-8, one line, 1–179
-characters) before writing and is deterministic.
+impulse purchase — to `/output/entry.txt`. This version buys the domain
+name for the idea the owner had in the shower, and the account reports,
+with equal professionalism, that renewing the owner's dignity declined.
+Candidate angles are judged in the `main.py` docstring. The program
+validates the gate (UTF-8, one line, 1–179 characters; entry is 112)
+before writing and is deterministic.
 
 ## Run it
 
